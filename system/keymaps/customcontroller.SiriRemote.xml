@@ -87,7 +87,7 @@
       <button id="4">ChannelUp</button>
       <button id="8">noop</button>
       <button id="9">noop</button>
-      <button id="10">noop</button>
+      <!-- swipe left --><button id="10">ActivateWindow(PVROSDChannels)</button>
       <button id="11">noop</button>
     </customcontroller>
   </FullscreenLiveTV>
